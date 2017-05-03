@@ -5,3 +5,4 @@ been considered thus far (though more many be added in the future).
 
 ## Use Case Diagram
 
+[[images/use-case-diagram.png]]
